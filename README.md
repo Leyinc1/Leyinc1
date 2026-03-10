@@ -31,10 +31,10 @@
   <table border="0">
     <tr>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=[TU_USUARIO]&show_icons=true&theme=radical" height="150" />
+        <img src="https://github-readme-stats.vercel.app/api?username=Leyinc1&show_icons=true&theme=radical" height="150" />
       </td>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[TU_USUARIO]&layout=compact&theme=radical" height="150" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leyinc1&layout=compact&theme=radical" height="150" />
       </td>
     </tr>
   </table>
@@ -45,10 +45,10 @@
 ### 📫 Cómo contactarme
 
 <div align="center">
-  <a href="https://linkedin.com/in/[TU_LINKEDIN]">
+  <a href="https://www.linkedin.com/in/manuelipenza/">
     <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:tu-correo@ejemplo.com">
+  <a href="mailto:manuelipenza@ejemplo.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </div>
