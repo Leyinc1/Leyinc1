@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="t">
+  <title id="t">¿Tienes un proyecto en mente? Escríbeme</title>
+  <rect width="1200" height="150" rx="24" fill="#F4B63F"/>
+  <text x="56" y="72" font-family="'Bricolage Grotesque','Segoe UI',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#0F2A4A">¿Tienes un proyecto en mente?</text>
+  <text x="58" y="110" font-family="'Instrument Sans','Segoe UI',Arial,sans-serif" font-size="21" fill="#0F2A4A">Páginas web y sistemas a medida para tu negocio. Cuéntame qué necesitas.</text>
+  <rect x="900" y="47" width="244" height="56" rx="28" fill="#0F2A4A"/>
+  <text x="1022" y="83" text-anchor="middle" font-family="'Instrument Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="600" fill="#F6F4EE">Escríbeme →</text>
+</svg>

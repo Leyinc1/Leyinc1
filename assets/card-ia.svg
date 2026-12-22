@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="t d">
+  <title id="t">Inteligencia artificial</title>
+  <desc id="d">Diseño e integro IA en productos: asistentes conversacionales, comprensión de lenguaje natural y desarrollo asistido por IA, con Python.</desc>
+  <defs>
+    <clipPath id="c"><rect width="1200" height="270" rx="24"/></clipPath>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="3" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="270" fill="#0F2A4A"/>
+    <rect width="1200" height="270" filter="url(#grain)" opacity="0.05"/>
+    <rect width="10" height="270" fill="#F4B63F"/>
+
+    <!-- red de nodos -->
+    <g stroke="#A9C7E8" stroke-opacity=".35" stroke-width="2" fill="none">
+      <path d="M 760 70 L 880 40 M 760 70 L 850 135 M 760 70 L 790 200 M 880 40 L 990 90 M 850 135 L 990 90 M 850 135 L 960 205 M 790 200 L 960 205 M 990 90 L 1100 60 M 990 90 L 1090 150 M 960 205 L 1090 150 M 1100 60 L 1090 150"/>
+    </g>
+    <g fill="#17375C" stroke="#A9C7E8" stroke-opacity=".6" stroke-width="2">
+      <circle cx="760" cy="70" r="12"/><circle cx="880" cy="40" r="10"/><circle cx="850" cy="135" r="14"/>
+      <circle cx="790" cy="200" r="10"/><circle cx="990" cy="90" r="16"/><circle cx="960" cy="205" r="12"/>
+      <circle cx="1100" cy="60" r="11"/><circle cx="1090" cy="150" r="14"/>
+    </g>
+    <g fill="#F4B63F">
+      <circle cx="850" cy="135" r="7"><animate attributeName="r" values="7;10;7" dur="2.4s" repeatCount="indefinite"/></circle>
+      <circle cx="990" cy="90" r="8"><animate attributeName="r" values="8;11;8" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+      <circle cx="1090" cy="150" r="7"><animate attributeName="r" values="7;10;7" dur="2.4s" begin="1.6s" repeatCount="indefinite"/></circle>
+    </g>
+    <circle r="4" fill="#F6F4EE"><animateMotion dur="4s" repeatCount="indefinite" path="M 760 70 L 850 135 L 990 90 L 1100 60"/></circle>
+
+    <rect x="64" y="36" width="176" height="34" rx="17" fill="#F4B63F"/>
+    <text x="82" y="59" font-family="'Instrument Sans','Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" fill="#0F2A4A">Mi especialidad</text>
+
+    <text x="62" y="136" font-family="'Bricolage Grotesque','Segoe UI',Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="-1.8" fill="#F6F4EE">Inteligencia artificial<tspan fill="#F4B63F">.</tspan></text>
+    <g font-family="'Instrument Sans','Segoe UI',Arial,sans-serif" font-size="20" fill="#F6F4EE">
+      <text x="64" y="176">Diseño e integro IA en productos reales: asistentes</text>
+      <text x="64" y="203">conversacionales, comprensión de lenguaje natural y</text>
+      <text x="64" y="230">desarrollo asistido por IA.</text>
+    </g>
+    <g font-family="'Instrument Sans','Segoe UI',Arial,sans-serif" font-size="14" font-weight="600" fill="#A9C7E8" text-anchor="middle">
+      <rect x="372" y="212" width="80" height="28" rx="14" fill="#17375C"/><text x="412" y="231">Python</text>
+      <rect x="460" y="212" width="94" height="28" rx="14" fill="#17375C"/><text x="507" y="231">Chatbots</text>
+      <rect x="562" y="212" width="58" height="28" rx="14" fill="#17375C"/><text x="591" y="231">NLU</text>
+    </g>
+  </g>
+</svg>

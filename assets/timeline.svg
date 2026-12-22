@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
+  <title id="t">Trayectoria</title>
+  <desc id="d">2023 inicio en ESAN. Marzo 2024 ponente en IEMTRONICS. Diciembre 2024 primeros clientes freelance. 2025 SAP BTP y ULATIN HACK. Julio 2025 PUSAQ y SLA App. 2027 egreso previsto de ESAN.</desc>
+  <defs><clipPath id="c"><rect width="1200" height="260" rx="24"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="260" fill="#0F2A4A"/>
+    <line x1="110" y1="130" x2="1090" y2="130" stroke="#A9C7E8" stroke-opacity=".3" stroke-width="3" stroke-linecap="round"/>
+    <line x1="110" y1="130" x2="910" y2="130" stroke="#F4B63F" stroke-width="3" stroke-linecap="round"/>
+    <line x1="910" y1="130" x2="1090" y2="130" stroke="#A9C7E8" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9"/>
+
+    <g fill="#F4B63F">
+      <circle cx="110" cy="130" r="10"/><circle cx="310" cy="130" r="10"/><circle cx="510" cy="130" r="10"/>
+      <circle cx="710" cy="130" r="10"/><circle cx="910" cy="130" r="10"/>
+    </g>
+    <circle cx="1090" cy="130" r="10" fill="#0F2A4A" stroke="#A9C7E8" stroke-width="3">
+      <animate attributeName="r" values="10;14;10" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <g font-family="'Instrument Sans','Segoe UI',Arial,sans-serif">
+      <g font-size="15" font-weight="700" fill="#F4B63F">
+        <text x="64" y="74">2023</text>
+        <text x="310" y="168" text-anchor="middle">Mar 2024</text>
+        <text x="510" y="74" text-anchor="middle">Dic 2024</text>
+        <text x="710" y="168" text-anchor="middle">2025</text>
+        <text x="910" y="74" text-anchor="middle">Jul 2025</text>
+        <text x="1136" y="168" text-anchor="end">2027</text>
+      </g>
+      <g font-size="18" font-weight="600" fill="#F6F4EE">
+        <text x="64" y="100">Inicio en ESAN</text>
+        <text x="310" y="196" text-anchor="middle">Ponente en IEMTRONICS</text>
+        <text x="510" y="100" text-anchor="middle">Primeros clientes freelance</text>
+        <text x="710" y="196" text-anchor="middle">SAP BTP y ULATIN HACK</text>
+        <text x="910" y="100" text-anchor="middle">PUSAQ y SLA App</text>
+        <text x="1136" y="196" text-anchor="end">Egreso previsto</text>
+      </g>
+    </g>
+  </g>
+</svg>

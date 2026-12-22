@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="t d">
+  <title id="t">Cómo trabajo</title>
+  <desc id="d">Requerimientos: hablo con quien usa el sistema. Desarrollo: entregas a plazo fijo. Producción: despliegue y soporte. Capacitación: manuales y transferencia.</desc>
+  <defs><clipPath id="c"><rect width="1200" height="150" rx="24"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="150" fill="#0F2A4A"/>
+    <line x1="72" y1="46" x2="900" y2="46" stroke="#A9C7E8" stroke-opacity=".3" stroke-width="3" stroke-linecap="round"/>
+    <line x1="72" y1="46" x2="1128" y2="46" stroke="#F4B63F" stroke-width="3" stroke-linecap="round" stroke-dasharray="0 0" opacity="0"/>
+    <g fill="#F4B63F"><circle cx="72" cy="46" r="9"/><circle cx="348" cy="46" r="9"/><circle cx="624" cy="46" r="9"/><circle cx="900" cy="46" r="9"/></g>
+    <line x1="72" y1="46" x2="900" y2="46" stroke="#F4B63F" stroke-width="3" stroke-linecap="round"/>
+    <circle r="5" fill="#F6F4EE"><animateMotion dur="6s" repeatCount="indefinite" path="M 72 46 L 900 46"/></circle>
+    <g font-family="'Bricolage Grotesque','Segoe UI',Arial,sans-serif" font-size="24" font-weight="800" fill="#F6F4EE">
+      <text x="64" y="92">Requerimientos</text>
+      <text x="340" y="92">Desarrollo</text>
+      <text x="616" y="92">Producción</text>
+      <text x="892" y="92">Capacitación</text>
+    </g>
+    <g font-family="'Instrument Sans','Segoe UI',Arial,sans-serif" font-size="16" fill="#A9C7E8">
+      <text x="64" y="120">Hablo con quien usa el sistema</text>
+      <text x="340" y="120">Entregas a plazo fijo</text>
+      <text x="616" y="120">Despliegue y soporte</text>
+      <text x="892" y="120">Manuales y transferencia</text>
+    </g>
+  </g>
+</svg>

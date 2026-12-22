@@ -1,17 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
   <title id="t">Manuel Ipenza</title>
-  <desc id="d">Desarrollador full stack. Estudiante de Ingeniería de Tecnología de la Información y Sistemas en ESAN.</desc>
+  <desc id="d">Desarrollador full stack y experto en inteligencia artificial. Desarrollo software de punta a punta.</desc>
   <defs>
-    <clipPath id="card"><rect width="1200" height="300" rx="24"/></clipPath>
+    <clipPath id="card"><rect width="1200" height="320" rx="24"/></clipPath>
   </defs>
   <g clip-path="url(#card)">
-    <rect width="1200" height="300" fill="#F6F4EE"/>
-    <rect x="1" y="1" width="1198" height="298" rx="23" fill="none" stroke="#DDE3EA" stroke-width="2"/>
-    <circle cx="1075" cy="215" r="230" fill="#F4B63F"/>
-    <rect x="64" y="58" width="236" height="36" rx="18" fill="#F4B63F"/>
-    <text x="82" y="82" font-family="'Instrument Sans','Segoe UI',Arial,sans-serif" font-size="17" font-weight="600" fill="#0F2A4A">Desarrollador full stack</text>
-    <text x="62" y="176" font-family="'Bricolage Grotesque','Segoe UI',Arial,sans-serif" font-size="84" font-weight="800" letter-spacing="-2" fill="#0F2A4A">Manuel Ipenza<tspan fill="#F4B63F">.</tspan></text>
-    <text x="64" y="222" font-family="'Instrument Sans','Segoe UI',Arial,sans-serif" font-size="25" fill="#4A5A6E">Software a medida · Backend, web y móvil</text>
-    <text x="64" y="258" font-family="'Instrument Sans','Segoe UI',Arial,sans-serif" font-size="20" fill="#4A5A6E">Ingeniería de TI y Sistemas, ESAN · Perú</text>
+    <rect width="1200" height="320" fill="#F6F4EE"/>
+    <rect x="1" y="1" width="1198" height="318" rx="23" fill="none" stroke="#DDE3EA" stroke-width="2"/>
+
+    <circle cx="1080" cy="230" r="232" fill="#F4B63F">
+      <animate attributeName="r" values="232;240;232" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+    </circle>
+    <circle cx="1080" cy="230" r="290" fill="none" stroke="#3E6A9A" stroke-opacity=".3" stroke-width="2" stroke-dasharray="3 10"/>
+    <circle r="9" fill="#0F2A4A">
+      <animateMotion dur="14s" repeatCount="indefinite" path="M 790 230 A 290 290 0 1 1 1370 230 A 290 290 0 1 1 790 230"/>
+    </circle>
+
+    <rect x="64" y="52" width="316" height="36" rx="18" fill="#F4B63F"/>
+    <text x="82" y="76" font-family="'Instrument Sans','Segoe UI',Arial,sans-serif" font-size="17" font-weight="600" fill="#0F2A4A">Desarrollador full stack e IA</text>
+
+    <text x="62" y="170" font-family="'Bricolage Grotesque','Segoe UI',Arial,sans-serif" font-size="88" font-weight="800" letter-spacing="-2" fill="#0F2A4A">Manuel Ipenza<tspan fill="#F4B63F">.</tspan>
+      <animate attributeName="opacity" values="0;1" dur="0.9s" fill="freeze"/>
+    </text>
+
+    <text x="64" y="222" font-family="'Instrument Sans','Segoe UI',Arial,sans-serif" font-size="28" font-weight="600" fill="#0F2A4A">Desarrollo software de punta a punta.</text>
+
+    <g font-family="'Instrument Sans','Segoe UI',Arial,sans-serif" font-size="21" fill="#3E6A9A">
+      <text x="64" y="266">Interfaz: Vue, React y Kotlin
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.23;0.25;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+      <text x="64" y="266" opacity="0">Servidor: .NET 9, Go y Node.js
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.27;0.48;0.50;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+      <text x="64" y="266" opacity="0">Datos: PostgreSQL y MySQL
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.50;0.52;0.73;0.75;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+      <text x="64" y="266" opacity="0">IA: asistentes y lenguaje natural
+        <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.75;0.77;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+    </g>
+    <rect x="64" y="284" width="48" height="4" rx="2" fill="#F4B63F"/>
   </g>
 </svg>
