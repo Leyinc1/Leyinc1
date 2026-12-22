@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Manuel Ipenza</title>
+  <desc id="d">Desarrollador full stack. Estudiante de Ingeniería de Tecnología de la Información y Sistemas en ESAN.</desc>
+  <defs>
+    <clipPath id="card"><rect width="1200" height="300" rx="24"/></clipPath>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="#0F2A4A"/>
+    <rect width="1200" height="300" filter="url(#grain)" opacity="0.05"/>
+    <circle cx="1075" cy="215" r="230" fill="#F4B63F"/>
+    <circle cx="1075" cy="215" r="230" fill="none" stroke="#0F2A4A" stroke-opacity="0.12" stroke-width="2"/>
+    <rect x="64" y="58" width="236" height="36" rx="18" fill="#F4B63F"/>
+    <text x="82" y="82" font-family="'Instrument Sans','Segoe UI',Arial,sans-serif" font-size="17" font-weight="600" fill="#0F2A4A">Desarrollador full stack</text>
+    <text x="62" y="176" font-family="'Bricolage Grotesque','Segoe UI',Arial,sans-serif" font-size="84" font-weight="800" letter-spacing="-2" fill="#F6F4EE">Manuel Ipenza<tspan fill="#F4B63F">.</tspan></text>
+    <text x="64" y="222" font-family="'Instrument Sans','Segoe UI',Arial,sans-serif" font-size="25" fill="#A9C7E8">Software a medida · Backend, web y móvil</text>
+    <text x="64" y="258" font-family="'Instrument Sans','Segoe UI',Arial,sans-serif" font-size="20" fill="#A9C7E8" opacity="0.8">Ingeniería de TI y Sistemas, ESAN · Perú</text>
+  </g>
+</svg>
